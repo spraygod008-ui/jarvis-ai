@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>JARVIS AI — Personal Workspace</title>
+<style>
+:root{color-scheme:dark;--bg:#07111f;--panel:#0d1b2c;--panel2:#10243a;--line:#1d3d58;--cyan:#55ddff;--text:#e8f7ff;--muted:#8eafc2;--green:#70e0b0;--red:#ff9b9b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -20%,#12334c 0,transparent 45%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Segoe UI,Arial,sans-serif;min-height:100vh}button,input,textarea{font:inherit}button{cursor:pointer}.hidden{display:none!important}.shell{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.side{border-right:1px solid var(--line);background:#081522;padding:24px 16px;display:flex;flex-direction:column;gap:22px}.brand{display:flex;align-items:center;gap:12px;padding:4px 8px}.brand-mark{height:40px;width:40px;border:1px solid var(--cyan);border-radius:50%;display:grid;place-items:center;color:var(--cyan);box-shadow:0 0 22px #1aa6ce66;font-size:21px}.brand b{letter-spacing:3px;font-size:18px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}.nav-label{color:#66869c;font-size:10px;letter-spacing:1.7px;padding:0 10px;text-transform:uppercase}.nav{display:grid;gap:6px}.nav button{border:1px solid transparent;background:transparent;color:#b8d0df;text-align:left;padding:11px 12px;border-radius:10px}.nav button:hover,.nav button.active{background:#10263b;border-color:#1b4964;color:var(--cyan)}.side-foot{margin-top:auto;color:var(--muted);font-size:12px;padding:10px}.main{min-width:0;padding:28px clamp(16px,4vw,54px) 42px;max-width:1500px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:2px;text-transform:uppercase}.top h1{font-size:clamp(24px,3vw,34px);margin:4px 0}.muted{color:var(--muted)}.profile{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}.avatar{height:34px;width:34px;border-radius:50%;background:#14334b;border:1px solid #28607b;display:grid;place-items:center;color:var(--cyan)}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,#102238,#0b1929);border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0;box-shadow:0 10px 32px #0002}.hero{grid-column:span 8;min-height:235px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #3ed7ff44;border-radius:50%;right:-40px;top:-20px;box-shadow:0 0 0 25px #3ed7ff08,0 0 0 55px #3ed7ff05}.hero h2{font-size:clamp(24px,3vw,38px);max-width:560px;line-height:1.12;margin:12px 0}.hero p{max-width:520px;color:var(--muted)}.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #28556b;background:#0c2639;border-radius:99px;padding:6px 10px;font-size:11px;color:var(--cyan)}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 9px var(--green)}.quick{grid-column:span 4;display:flex;flex-direction:column;justify-content:space-between}.quick h3,.section-title{margin:0 0 14px;font-size:16px}.quicklinks{display:grid;gap:9px}.quicklinks a,.feature a{color:var(--text);text-decoration:none}.quicklinks a{background:#0a1725;border:1px solid var(--line);border-radius:10px;padding:10px 12px}.quicklinks a:hover,.feature:hover{border-color:var(--cyan)}.stat{grid-column:span 3}.stat strong{font-size:25px;display:block;margin:6px 0}.stat small{color:var(--muted)}.feature{grid-column:span 4;min-height:155px;transition:.2s}.feature .ico{font-size:22px;color:var(--cyan)}.feature h3{margin:12px 0 4px}.feature p{font-size:13px;color:var(--muted);margin:0}.section{grid-column:1/-1}.chat-card{grid-column:span 8}.chat-log{height:330px;overflow:auto;background:#081522;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:12px}.bubble{max-width:88%;padding:11px 13px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}.bubble.ai{background:#10283d;border:1px solid #1c506b;align-self:flex-start}.bubble.user{background:#0b526b;align-self:flex-end}.bubble b{display:block;font-size:10px;color:var(--cyan);letter-spacing:1px;margin-bottom:4px}.composer{display:flex;gap:8px;margin-top:12px}.composer input,.login-box input{flex:1;min-width:0;background:#081522;border:1px solid var(--line);border-radius:10px;padding:13px;color:var(--text);outline:none}.composer input:focus,.login-box input:focus{border-color:var(--cyan)}.btn{border:1px solid #2d9cbd;background:#08799b;color:white;border-radius:10px;padding:11px 15px}.btn:hover{background:#0a8bb0}.btn.secondary{background:#102238;border-color:var(--line);color:#c5deeb}.btn:disabled{opacity:.5;cursor:wait}.chat-side{grid-column:span 4}.tool-list{display:grid;gap:10px}.tool-list div{border-bottom:1px solid var(--line);padding:7px 0}.tool-list b{display:block;font-size:13px}.tool-list small{color:var(--muted)}.status{font-size:12px;color:var(--muted);margin-top:8px}.login-wrap{min-height:100vh;display:grid;place-items:center;padding:20px}.login-box{width:min(440px,100%);text-align:center;padding:32px;background:#0d1b2c;border:1px solid var(--line);border-radius:20px}.login-box .brand-mark{margin:0 auto 18px;height:72px;width:72px;font-size:32px}.login-box h1{letter-spacing:5px}.login-box p{color:var(--muted)}.login-box button{width:100%;margin-top:12px}.error{color:var(--red)}.footer{color:#66869c;font-size:11px;margin-top:26px;text-align:center}.view{display:none}.view.active{display:block}.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.email-row{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.email-row b{display:block}.email-row small{color:var(--muted)}@media(max-width:950px){.shell{grid-template-columns:1fr}.side{position:sticky;top:0;z-index:5;border-right:0;border-bottom:1px solid var(--line);padding:10px 14px;flex-direction:row;align-items:center;justify-content:space-between}.brand{padding:0}.brand-mark{height:34px;width:34px}.nav-label,.side-foot{display:none}.nav{display:flex;gap:3px;overflow:auto}.nav button{white-space:nowrap;padding:8px}.main{padding-top:20px}.hero{grid-column:span 12}.quick{grid-column:span 12}.chat-card,.chat-side{grid-column:span 12}}@media(max-width:600px){.nav button{font-size:12px;padding:7px}.profile span{display:none}.stat{grid-column:span 6}.feature{grid-column:span 12}.composer{flex-wrap:wrap}.composer input{flex-basis:100%}.hero{min-height:260px}.main{padding-left:14px;padding-right:14px}}
+</style>
+</head>
+<body>
+<section id="loginView" class="login-wrap">
+ <div class="login-box"><div class="brand-mark">◉</div><div class="eyebrow">Private personal assistant</div><h1>JARVIS AI</h1><p>Sign in with the authorized Google account to open your private workspace.</p><button id="loginBtn" class="btn">Continue with Google</button><div id="loginStatus" class="status">Secure sign-in powered by Supabase.</div></div>
+</section>
+<div id="app" class="shell hidden">
+ <aside class="side">
+  <div class="brand"><div class="brand-mark">◉</div><div><b>JARVIS</b><small>PERSONAL AI</small></div></div>
+  <div><div class="nav-label">Workspace</div><nav class="nav">
+   <button class="active" data-view="home">⌂ Home</button><button data-view="assistant">✧ AI Chat</button><button data-view="tools">▦ Tools</button>
+  </nav></div>
+  <div class="side-foot">PRIVATE ACCESS · OWNER ONLY<br>JARVIS AI workspace</div>
+  <button id="signOutBtn" class="btn secondary">Sign out</button>
+ </aside>
+ <main class="main">
+  <header class="top"><div><div class="eyebrow">Personal command center</div><h1 id="pageTitle">Good to see you.</h1><div class="muted" id="dateLine">Your workspace is ready.</div></div><div class="profile"><div class="avatar">U</div><span id="userEmail"></span></div></header>
+  <section id="home" class="view active">
+   <div class="grid">
+    <article class="card hero"><span class="pill"><span class="dot"></span> SYSTEM READY</span><h2>Your personal AI command center.</h2><p>Chat with JARVIS in Hindi, Hinglish or English. Open your creator tools and continue your existing workflows from one place.</p><button class="btn" data-go="assistant">Start a conversation →</button></article>
+    <article class="card quick"><div><h3>Quick launch</h3><div class="quicklinks"><a href="/youtube-agent.html">▶ YouTube Agent <span class="muted">↗</span></a><a href="/video-studio.html">▣ Free Video Studio <span class="muted">↗</span></a><a href="https://t.me/" target="_blank" rel="noopener">✈ Telegram <span class="muted">↗</span></a></div></div><small class="muted">Existing tools open in their current pages.</small></article>
+    <article class="card stat"><small>AI assistant</small><strong>Ready</strong><small>OpenRouter free model route</small></article>
+    <article class="card stat"><small>Voice interface</small><strong>Browser</strong><small>Speech recognition & playback</small></article>
+    <article class="card stat"><small>Access</small><strong>Private</strong><small>Authorized account only</small></article>
+    <article class="card section"><h2 class="section-title">Your JARVIS tools</h2><div class="grid">
+     <a class="card feature" href="/youtube-agent.html"><span class="ico">▶</span><h3>YouTube Agent</h3><p>Scripts, SEO packages, content plans and channel workflows.</p></a>
+     <a class="card feature" href="/video-studio.html"><span class="ico">▣</span><h3>AI Video Studio</h3><p>Plan videos, search stock footage and prepare thumbnails.</p></a>
+     <a class="card feature" href="https://t.me/" target="_blank" rel="noopener"><span class="ico">✈</span><h3>Telegram</h3><p>Open Telegram to continue your private JARVIS bot conversation.</p></a>
+    </div></article>
+   </div>
+  </section>
+  <section id="assistant" class="view">
+   <div class="grid">
+    <article class="card chat-card"><h2 class="section-title">Talk to JARVIS</h2><p class="muted">Type a message or use your microphone. Replies follow your language.</p>
+     <div id="chatLog" class="chat-log"><div class="bubble ai"><b>JARVIS</b>नमस्ते! मैं JARVIS हूँ। बताइए, आज क्या करना है?</div></div>
+     <div class="composer"><input id="messageInput" maxlength="4000" placeholder="Ask JARVIS anything... / कुछ भी पूछें"><button id="voiceBtn" class="btn secondary" title="Speak">🎙</button><button id="sendBtn" class="btn">Send</button></div><div id="chatStatus" class="status">Ready when you are.</div>
+    </article>
+    <aside class="card chat-side"><h3 class="section-title">Voice controls</h3><div class="tool-list"><div><b>🎙 Hindi voice input</b><small>Uses browser speech recognition. Chrome recommended.</small></div><div><b>🔊 Spoken replies</b><small>Reads JARVIS responses aloud using your browser.</small></div><div><b>🔐 Private session</b><small>Only the configured owner account can use the assistant API.</small></div></div><div class="toolbar"><button id="repeatBtn" class="btn secondary">Repeat last reply</button><button id="clearBtn" class="btn secondary">Clear chat</button></div></aside>
+   </div>
+  </section>
+  <section id="tools" class="view"><div class="grid">
+   <article class="card section"><h2 class="section-title">Connected workflows</h2><p class="muted">These pages already exist in your repository. This workspace links to them without replacing their code.</p><div class="grid">
+    <a class="card feature" href="/youtube-agent.html"><span class="ico">▶</span><h3>YouTube Agent</h3><p>AI-assisted creator workflows and private uploads.</p></a>
+    <a class="card feature" href="/video-studio.html"><span class="ico">▣</span><h3>Video Studio</h3><p>Script planning, stock search and thumbnail creation.</p></a>
+    <a class="card feature" href="https://t.me/" target="_blank" rel="noopener"><span class="ico">✈</span><h3>Telegram</h3><p>Open Telegram in a new tab.</p></a>
+   </div></article>
+   <article class="card section"><h2 class="section-title">Integration notes</h2><p class="muted">Gmail and YouTube OAuth remain available from the existing sign-in page. This new workspace does not request additional account permissions or expose API keys.</p><a class="btn secondary" href="/">Open original sign-in / integrations page</a></article>
+  </div></section>
+  <div class="footer">JARVIS AI · Private workspace · Existing project files preserved</div>
+ </main>
+</div>
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+const SUPABASE_URL="https://brpszcevzqwuiuvqcfri.supabase.co";
+const SUPABASE_KEY="sb_publishable_oj-G9SY6GeqioBpgRUryHw_YjktCaU9";
+const OWNER_EMAIL="spraygod008@gmail.com";
+const supabase=createClient(SUPABASE_URL,SUPABASE_KEY);
+const $=id=>document.getElementById(id);
+let accessToken=null,lastReply="नमस्ते! मैं JARVIS हूँ। बताइए, आज क्या करना है?";
+function status(message,error){$("chatStatus").textContent=message;$("chatStatus").className="status"+(error?" error":"")}
+function showLogin(message,error){$("loginView").classList.remove("hidden");$("app").classList.add("hidden");$("loginStatus").textContent=message;$("loginStatus").className="status"+(error?" error":"")}
+async function acceptSession(session){
+ if(!session){accessToken=null;showLogin("Sign in with the authorized Google account.");return}
+ const email=(session.user?.email||"").toLowerCase();
+ if(email!==OWNER_EMAIL){await supabase.auth.signOut();showLogin("Access denied. This JARVIS workspace is private.",true);return}
+ accessToken=session.access_token;$("loginView").classList.add("hidden");$("app").classList.remove("hidden");$("userEmail").textContent=email;
+ const h=new Date().getHours();$("pageTitle").textContent=(h<12?"Good morning":h<17?"Good afternoon":"Good evening")+".";
+ $("dateLine").textContent=new Intl.DateTimeFormat("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(new Date())+" · All systems ready";
+}
+$("loginBtn").addEventListener("click",async()=>{const b=$("loginBtn");b.disabled=true;b.textContent="Connecting...";showLogin("Opening secure Google sign-in...");try{const {error}=await supabase.auth.signInWithOAuth({provider:"google",options:{redirectTo:window.location.origin,queryParams:{prompt:"select_account"}}});if(error)throw error;}catch(e){showLogin("Sign-in failed: "+e.message,true);b.disabled=false;b.textContent="Continue with Google";}});
+supabase.auth.onAuthStateChange((_event,session)=>{acceptSession(session)});
+supabase.auth.getSession().then(({data,error})=>{if(error)throw error;return acceptSession(data.session)}).catch(e=>showLogin("Could not check session: "+e.message,true));
+document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>switchView(b.dataset.view)));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>switchView(b.dataset.go)));
+function switchView(name){document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));$(name).classList.add("active");document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===name));$("pageTitle").textContent=name==="home"?"Your workspace":name==="assistant"?"AI Assistant":"Tools & integrations";}
+function addBubble(who,text){const el=document.createElement("div");el.className="bubble "+(who==="YOU"?"user":"ai");const label=document.createElement("b");label.textContent=who;el.appendChild(label);el.appendChild(document.createTextNode(text));$("chatLog").appendChild(el);$("chatLog").scrollTop=$("chatLog").scrollHeight;}
+async function sendMessage(){const input=$("messageInput"),button=$("sendBtn"),message=input.value.trim();if(!message||button.disabled)return;if(!accessToken){status("Your session expired. Please sign in again.",true);return;}addBubble("YOU",message);input.value="";button.disabled=true;button.textContent="Thinking…";status("JARVIS is thinking…");try{const r=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+accessToken},body:JSON.stringify({message})});const data=await r.json();if(!r.ok)throw new Error(data.error||"Request failed");if(typeof data.reply!=="string"||!data.reply.trim())throw new Error("JARVIS returned an empty reply.");lastReply=data.reply.trim();addBubble("JARVIS",lastReply);status("AI response received.");speakReply();}catch(e){status(e.message,true);addBubble("JARVIS","Sorry, "+e.message);}finally{button.disabled=false;button.textContent="Send";input.focus();}}
+$("sendBtn").addEventListener("click",sendMessage);$("messageInput").addEventListener("keydown",e=>{if(e.key==="Enter")sendMessage()});
+function speakReply(){if(!("speechSynthesis"in window)){status("Speech playback is not supported in this browser.",true);return}speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(lastReply);utterance.lang=/[\u0900-\u097F]/.test(lastReply)?"hi-IN":"en-US";speechSynthesis.speak(utterance);}
+$("repeatBtn").addEventListener("click",speakReply);$("clearBtn").addEventListener("click",()=>{$("chatLog").replaceChildren();status("Chat cleared.");});
+$("voiceBtn").addEventListener("click",()=>{const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SpeechRecognition){status("Voice input is not supported here. Try Chrome.",true);return}const recognition=new SpeechRecognition();recognition.lang="hi-IN";recognition.interimResults=false;recognition.onstart=()=>status("Listening… speak now.");recognition.onresult=e=>{$("messageInput").value=e.results[0][0].transcript;sendMessage()};recognition.onerror=()=>status("Microphone permission or recognition error.",true);recognition.onend=()=>{if($("chatStatus").textContent==="Listening… speak now.")status("Ready.");};recognition.start();});
+$("signOutBtn").addEventListener("click",async()=>{await supabase.auth.signOut();accessToken=null;showLogin("You have signed out.");});
+</script>
+</body></html>
